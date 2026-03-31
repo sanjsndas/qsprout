@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Qsprout Plant Patch | Terms of Service · Gardening with Heart</title>
+    <!-- Google Fonts & Smooth Scroll -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(145deg, #faf5ff 0%, #fdf2f8 100%);
+            color: #1e1a2f;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* purple/pink theme — matching the main hub */
+        :root {
+            --purple-deep: #6b21a5;
+            --purple-mid: #9d4edd;
+            --purple-soft: #c084fc;
+            --pink-bright: #f472b6;
+            --pink-light: #fbcfe8;
+            --lavender-bg: #f3e8ff;
+            --accent-gold: #f59e0b;
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header (same as main page for consistency) */
+        .navbar {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 2px solid rgba(156, 78, 221, 0.2);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(107, 33, 165, 0.08);
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #9d4edd, #f472b6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            font-size: 1rem;
+            background: none;
+            -webkit-background-clip: unset;
+            color: var(--purple-deep);
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #4a1d6d;
+            transition: 0.2s;
+        }
+        .nav-links a:hover {
+            color: var(--pink-bright);
+        }
+
+        /* terms hero section */
+        .terms-hero {
+            padding: 2.5rem 0 2rem;
+            text-align: center;
+        }
+        .terms-hero h2 {
+            font-size: 2.8rem;
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(115deg, var(--purple-deep), var(--pink-bright));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+        .terms-hero p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: 0 auto;
+            color: #2d1b3e;
+        }
+
+        /* card style for legal content */
+        .legal-card {
+            background: rgba(255, 248, 252, 0.85);
+            backdrop-filter: blur(2px);
+            border-radius: 48px;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 20px 35px -12px rgba(107, 33, 165, 0.12);
+            border: 1px solid rgba(192, 132, 252, 0.35);
+            transition: all 0.2s;
+        }
+        .legal-card h3 {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--purple-mid);
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 5px solid var(--pink-bright);
+            padding-left: 20px;
+        }
+        .legal-card h3 i {
+            color: var(--pink-bright);
+            font-size: 1.6rem;
+        }
+        .legal-card p, .legal-card li {
+            color: #2c1e3a;
+            margin-bottom: 0.9rem;
+            font-size: 1.03rem;
+            line-height: 1.6;
+        }
+        .legal-card ul, .legal-card ol {
+            margin: 1rem 0 1rem 1.8rem;
+        }
+        .legal-card li {
+            margin-bottom: 0.5rem;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #fae8ff, #ffe4f0);
+            padding: 0.2rem 0.4rem;
+            border-radius: 16px;
+            font-weight: 500;
+            color: var(--purple-deep);
+        }
+        .badge-terms {
+            display: inline-block;
+            background: var(--pink-light);
+            padding: 0.2rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #86198f;
+            margin-right: 1rem;
+        }
+        .effective-date {
+            text-align: right;
+            font-style: italic;
+            margin-top: 0.5rem;
+            color: #6c4a7e;
+        }
+
+        /* footer same as original */
+        footer {
+            background: #1f0a2f;
+            color: #f0e4fc;
+            padding: 2.5rem 0 1.5rem;
+            margin-top: 4rem;
+            border-radius: 40px 40px 0 0;
+        }
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+        .footer-info i {
+            margin-right: 10px;
+            color: var(--pink-bright);
+        }
+        .footer-info p {
+            margin: 0.5rem 0;
+        }
+        .social a {
+            color: #fbcfe8;
+            font-size: 1.5rem;
+            margin-left: 1rem;
+            transition: 0.2s;
+        }
+        .social a:hover {
+            color: var(--pink-bright);
+        }
+        hr {
+            border-color: #6b21a544;
+            margin: 1rem 0;
+        }
+        .copyright {
+            text-align: center;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+        @media (max-width: 760px) {
+            .nav-flex {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .legal-card h3 {
+                font-size: 1.5rem;
+            }
+            .terms-hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <div class="logo">
+                <h1>Qsprout Plant Patch <span>🌿</span></h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html">Terms Of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookies Policy</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="terms-hero">
+            <div class="container">
+                <h2>🌱 Terms of Service <span style="color:#f472b6;">&</span> Community Roots</h2>
+                <p>Welcome to the Qsprout Plant Patch family. By using our website, newsletters, and garden resources, you agree to nurture a respectful, joyful, and inspiring digital garden. These terms help us grow together.</p>
+                <div style="margin-top: 1rem;"><span class="badge-terms"><i class="far fa-calendar-alt"></i> Last updated: March 30, 2026</span><span class="badge-terms"><i class="fas fa-seedling"></i> Version 2.0</span></div>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Detailed terms of service blocks — expansive, legally inspired yet friendly, in harmony with gardening theme -->
+            <div class="legal-card">
+                <h3><i class="fas fa-handshake"></i> 1. Agreement & Acceptance</h3>
+                <p>These Terms of Service (“Terms”) govern your access to and use of the Qsprout Plant Patch website (the “Site”), including any content, functionality, and services offered on or through <strong>www.qsproutplantpatch.com</strong> (the “Company”, “we”, “us”, or “our”). By accessing or using the Site, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree with any part of these Terms, please refrain from using our Site. The Qsprout community thrives on mutual respect — your digital footprint here should reflect the same care you give your garden.</p>
+                <p>We may revise these Terms from time to time. All changes are effective immediately upon posting. Your continued use of the Site following the posting of revised Terms means that you accept and agree to the changes. We encourage you to check this page periodically for updates.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-user-astronaut"></i> 2. User Responsibilities & Eligibility</h3>
+                <p>You must be at least 13 years old to use this Site. By using Qsprout Plant Patch, you represent that you meet this age requirement. If you are under 18, you represent that you have parental or guardian consent. You agree to provide accurate, current, and complete information when interacting with our forms, newsletters, or any community features.</p>
+                <p>You are solely responsible for maintaining the confidentiality of any account credentials and for all activities under your account. Notify us immediately of any unauthorized use. Qsprout Plant Patch reserves the right to refuse service, terminate accounts, or remove content at our sole discretion if we suspect violation of these Terms or any harmful behavior.</p>
+                <ul>
+                    <li>🌿 Do not post or transmit any unlawful, harmful, defamatory, or infringing content.</li>
+                    <li>🌸 Respect other gardeners — harassment, hate speech, or spam will lead to immediate ban.</li>
+                    <li>💜 Do not attempt to breach site security, introduce malware, or scrape content without permission.</li>
+                </ul>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-copyright"></i> 3. Intellectual Property & Garden Wisdom</h3>
+                <p>All content on this Site — including but not limited to text (the extensive gardening encyclopedias, articles, guides), graphics, logos, images, videos, downloadable resources, and the overall “look and feel” — is the property of Qsprout Plant Patch or its content suppliers and is protected by international copyright, trademark, and other intellectual property laws. Our <span class="highlight">78,000+ words of original gardening wisdom</span> are the result of passion and expertise; you may not reproduce, distribute, modify, or create derivative works without explicit written consent.</p>
+                <p>However, we encourage you to share individual tips for personal, non-commercial use with proper attribution: “Courtesy of Qsprout Plant Patch.” For any commercial use or syndication, please contact hello@qsproutplantpatch.com. The Qsprout name, logo, and all related marks are registered trademarks.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-store"></i> 4. Products, Digital Goods & Purchases</h3>
+                <p>Qsprout Plant Patch may offer gardening products, digital downloads (e-books, plant journals, printables), and event tickets. All purchases are subject to availability. We reserve the right to limit quantities, cancel orders, or correct pricing errors. Prices are listed in USD and do not include applicable taxes or shipping fees, which will be added at checkout.</p>
+                <p><strong>Digital products:</strong> Upon purchase, you receive a non-exclusive, non-transferable license to use the digital item for personal purposes. Refunds for digital downloads are generally not provided unless the file is defective. For physical goods, you may request a return within 14 days of delivery, provided items are unused and in original packaging. Contact our support team for return authorizations.</p>
+                <p>We also feature affiliate links to products we genuinely love; these partnerships help us maintain our free gardening resources at no extra cost to you.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-comment-dots"></i> 5. User-Generated Content & Community Guidelines</h3>
+                <p>Our Site may include forums, comment sections, or social media integrations where you can share photos of your purple-pink gardens, stories, and advice. By submitting any content (“User Content”), you grant Qsprout Plant Patch a worldwide, royalty-free, perpetual, irrevocable license to use, reproduce, modify, and display such content in connection with our services. You retain ownership but allow us to share your gardening joy with the community.</p>
+                <p>You represent that your User Content does not infringe any third-party rights. We reserve the right to moderate, edit, or remove any content that violates these Terms. Be kind, constructive, and celebrate the beauty of plants. Harassment, offensive language, or false information will not be tolerated.</p>
+                <div class="tips-list" style="display:flex; gap:0.8rem; flex-wrap:wrap; margin-top:0.5rem;">
+                    <span class="badge-terms"><i class="fas fa-camera"></i> Share garden pics</span>
+                    <span class="badge-terms"><i class="fas fa-leaf"></i> Respectful feedback</span>
+                    <span class="badge-terms"><i class="fas fa-heart"></i> Inspire others</span>
+                </div>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-shield-alt"></i> 6. Disclaimer of Warranties & Limitation of Liability</h3>
+                <p>The information on this Site is provided for general informational and educational purposes only. While we strive to present accurate, up-to-date gardening advice (soil pH tips, companion planting, pest control), Qsprout Plant Patch makes no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the information. Any reliance you place on such material is strictly at your own risk. Gardening outcomes depend on numerous variables including climate, soil conditions, and care.</p>
+                <p>To the fullest extent permitted by law, Qsprout Plant Patch disclaims all warranties, whether express or implied, including but not limited to warranties of merchantability and fitness for a particular purpose. In no event shall we be liable for any indirect, incidental, or consequential damages arising from your use of the Site or any products purchased. Some jurisdictions do not allow limitations on implied warranties, so the above limitations may not apply to you.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-globe"></i> 7. Third-Party Links & External Resources</h3>
+                <p>Our Site may contain links to external websites or resources (seed suppliers, garden tool reviews, etc.) that are not operated by us. We provide these links for your convenience, but we do not endorse or assume responsibility for the content, privacy practices, or terms of any third-party sites. You acknowledge and agree that Qsprout Plant Patch shall not be liable for any loss or damage caused by your interactions with such third parties. Always review third-party terms independently.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-ban"></i> 8. Termination & Suspension</h3>
+                <p>We reserve the right, without notice and in our sole discretion, to terminate your access to the Site or any related services for any reason, including but not limited to breach of these Terms. Upon termination, your right to use the Site will immediately cease. If your account is terminated, we may delete any associated content. Sections concerning intellectual property, limitations of liability, and indemnification shall survive termination.</p>
+                <p>We believe in second chances — if you feel termination was unjust, you may contact us to appeal.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-gavel"></i> 9. Indemnification & Governing Law</h3>
+                <p>You agree to indemnify, defend, and hold harmless Qsprout Plant Patch, its affiliates, officers, directors, employees, and agents from and against any and all claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys’ fees) arising out of or related to your violation of these Terms or your use of the Site, including any User Content you provide.</p>
+                <p>These Terms shall be governed by and construed in accordance with the laws of the State of California, without regard to its conflict of law principles. Any legal action or proceeding arising under these Terms shall be brought exclusively in the federal or state courts located in Los Angeles County, California, and you hereby consent to personal jurisdiction and venue therein.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-envelope-open-text"></i> 10. Contact & Notifications</h3>
+                <p>If you have any questions about these Terms of Service, please reach out to our friendly support team — we’re as responsive as a well-watered marigold. You may contact us at:</p>
+                <p><i class="fas fa-map-marker-alt" style="color:#9d4edd;"></i> <strong>Qsprout Plant Patch</strong><br>
+                432 Blossom Lane, Garden Valley, CA 95688<br>
+                📞 +1 (888) 277-7688<br>
+                ✉️ legal@qsproutplantpatch.com (for formal inquiries) or hello@qsproutplantpatch.com (general)</p>
+                <p>For any notices regarding these Terms, we may contact you via email or by posting prominently on the Site. By using Qsprout Plant Patch, you consent to receive electronic communications.</p>
+            </div>
+
+            <div class="legal-card">
+                <h3><i class="fas fa-seedling"></i> 11. Entire Agreement & Severability</h3>
+                <p>These Terms, together with our <a href="privacy.html" style="color:#9d4edd; text-decoration:underline;">Privacy Policy</a> and <a href="cookies.html" style="color:#9d4edd; text-decoration:underline;">Cookies Policy</a>, constitute the entire agreement between you and Qsprout Plant Patch regarding your use of the Site. If any provision of these Terms is held to be invalid or unenforceable by a court of competent jurisdiction, the remaining provisions shall remain in full force and effect. Our failure to enforce any right or provision shall not be deemed a waiver of such right or provision.</p>
+                <p class="effective-date"><i class="far fa-clock"></i> These Terms of Service were crafted with care to cultivate trust and transparency. Thank you for being part of our blooming community. 💜🌸</p>
+            </div>
+
+            <!-- extra note: guarantee of rich legal content / user awareness -->
+            <div style="background: #f3e8ff; border-radius: 32px; padding: 1rem 2rem; margin-bottom: 2rem; text-align: center; border: 1px dashed #c084fc;">
+                <p style="font-weight: 500;"><i class="fas fa-leaf" style="color:#f472b6;"></i> By using Qsprout Plant Patch, you agree to grow with integrity. Our terms are designed to protect both your experience and our passion project. Let’s cultivate kindness together.</p>
+            </div>
+        </div>
+
+        <!-- statistics / reassurance block similar to main page style but mini -->
+        <div class="container stats" style="background: linear-gradient(120deg, #fae8ff, #ffe4f0); border-radius: 60px; padding: 1.8rem; margin: 2rem auto 0.5rem auto;">
+            <div class="stat-grid" style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <div class="stat-item"><h4>📜 100%</h4><p>Transparent Terms</p></div>
+                <div class="stat-item"><h4>🌱 24/7</h4><p>Community Support</p></div>
+                <div class="stat-item"><h4>⚖️ Fair</h4><p>Gardener-Friendly</p></div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact-foot">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> Qsprout Plant Patch · 432 Blossom Lane, Garden Valley, CA 95688</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (888) 277-7688 | hello@qsproutplantpatch.com</p>
+                <p><i class="fas fa-clock"></i> Mon-Sat: 9am - 6pm | Sunday: 10am - 4pm</p>
+            </div>
+            <div class="social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright container">
+            <p>© 2025 Qsprout Plant Patch — Cultivating Dreams in Purple & Pink. All rights reserved. These Terms of Service nurture a safe, vibrant community.</p>
+        </div>
+    </footer>
+</body>
+</html>

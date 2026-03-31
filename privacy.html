@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Qsprout Plant Patch | Privacy Policy · Your Data, Respected Like a Rare Orchid</title>
+    <!-- Google Fonts & Smooth Scroll -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(145deg, #faf5ff 0%, #fdf2f8 100%);
+            color: #1e1a2f;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* purple/pink theme — matching the main hub & terms */
+        :root {
+            --purple-deep: #6b21a5;
+            --purple-mid: #9d4edd;
+            --purple-soft: #c084fc;
+            --pink-bright: #f472b6;
+            --pink-light: #fbcfe8;
+            --lavender-bg: #f3e8ff;
+            --accent-gold: #f59e0b;
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header (same as main & terms) */
+        .navbar {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 2px solid rgba(156, 78, 221, 0.2);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(107, 33, 165, 0.08);
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #9d4edd, #f472b6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            font-size: 1rem;
+            background: none;
+            -webkit-background-clip: unset;
+            color: var(--purple-deep);
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #4a1d6d;
+            transition: 0.2s;
+        }
+        .nav-links a:hover {
+            color: var(--pink-bright);
+        }
+
+        /* privacy hero section */
+        .privacy-hero {
+            padding: 2.5rem 0 2rem;
+            text-align: center;
+        }
+        .privacy-hero h2 {
+            font-size: 2.8rem;
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(115deg, var(--purple-deep), var(--pink-bright));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+        .privacy-hero p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: 0 auto;
+            color: #2d1b3e;
+        }
+
+        /* legal card style (consistent with terms) */
+        .legal-card {
+            background: rgba(255, 248, 252, 0.85);
+            backdrop-filter: blur(2px);
+            border-radius: 48px;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 20px 35px -12px rgba(107, 33, 165, 0.12);
+            border: 1px solid rgba(192, 132, 252, 0.35);
+            transition: all 0.2s;
+        }
+        .legal-card h3 {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--purple-mid);
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 5px solid var(--pink-bright);
+            padding-left: 20px;
+        }
+        .legal-card h3 i {
+            color: var(--pink-bright);
+            font-size: 1.6rem;
+        }
+        .legal-card p, .legal-card li {
+            color: #2c1e3a;
+            margin-bottom: 0.9rem;
+            font-size: 1.03rem;
+            line-height: 1.6;
+        }
+        .legal-card ul, .legal-card ol {
+            margin: 1rem 0 1rem 1.8rem;
+        }
+        .legal-card li {
+            margin-bottom: 0.5rem;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #fae8ff, #ffe4f0);
+            padding: 0.2rem 0.4rem;
+            border-radius: 16px;
+            font-weight: 500;
+            color: var(--purple-deep);
+        }
+        .badge-privacy {
+            display: inline-block;
+            background: var(--pink-light);
+            padding: 0.2rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #86198f;
+            margin-right: 1rem;
+        }
+        .effective-date {
+            text-align: right;
+            font-style: italic;
+            margin-top: 0.5rem;
+            color: #6c4a7e;
+        }
+        /* simple table for cookie data / rights */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            background: rgba(255, 242, 250, 0.7);
+            border-radius: 24px;
+            overflow: hidden;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #e2c7f0;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        .data-table th {
+            background: #f3e0ff;
+            color: #4a1d6d;
+            font-weight: 700;
+        }
+
+        /* footer same */
+        footer {
+            background: #1f0a2f;
+            color: #f0e4fc;
+            padding: 2.5rem 0 1.5rem;
+            margin-top: 4rem;
+            border-radius: 40px 40px 0 0;
+        }
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+        .footer-info i {
+            margin-right: 10px;
+            color: var(--pink-bright);
+        }
+        .footer-info p {
+            margin: 0.5rem 0;
+        }
+        .social a {
+            color: #fbcfe8;
+            font-size: 1.5rem;
+            margin-left: 1rem;
+            transition: 0.2s;
+        }
+        .social a:hover {
+            color: var(--pink-bright);
+        }
+        hr {
+            border-color: #6b21a544;
+            margin: 1rem 0;
+        }
+        .copyright {
+            text-align: center;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+        @media (max-width: 760px) {
+            .nav-flex {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .legal-card h3 {
+                font-size: 1.5rem;
+            }
+            .privacy-hero h2 {
+                font-size: 2rem;
+            }
+            .data-table th, .data-table td {
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <div class="logo">
+                <h1>Qsprout Plant Patch <span>🌿</span></h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html">Terms Of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookies Policy</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="privacy-hero">
+            <div class="container">
+                <h2>🔒 Privacy Policy · Rooted in Trust</h2>
+                <p>Your personal information is as precious as a heirloom seed. We handle it with care, transparency, and respect — because privacy is part of cultivating a safe digital garden.</p>
+                <div style="margin-top: 1rem;"><span class="badge-privacy"><i class="far fa-calendar-alt"></i> Last updated: March 30, 2026</span><span class="badge-privacy"><i class="fas fa-user-shield"></i> GDPR & CCPA ready</span></div>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- 1. Introduction -->
+            <div class="legal-card">
+                <h3><i class="fas fa-seedling"></i> 1. Our Commitment to Privacy</h3>
+                <p>At Qsprout Plant Patch (“we,” “us,” “our”), we believe that strong privacy practices are the foundation of a healthy community. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website (www.qsproutplantpatch.com), subscribe to our newsletter, purchase our products, or interact with our gardening content. Please read this policy carefully. By using our services, you consent to the data practices described herein.</p>
+                <p>We are committed to complying with applicable privacy laws, including the California Consumer Privacy Act (CCPA) and the General Data Protection Regulation (GDPR) for users in the European Economic Area (EEA). If you have any concerns, our contact details are listed at the end of this policy.</p>
+            </div>
+
+            <!-- 2. Information We Collect -->
+            <div class="legal-card">
+                <h3><i class="fas fa-database"></i> 2. What Information We Collect</h3>
+                <p>We collect information that identifies you personally (“Personal Data”) and non-personally identifiable information to improve your experience. Here’s a breakdown:</p>
+                <ul>
+                    <li><span class="highlight">🌿 Personal Data You Provide:</span> When you sign up for our newsletter, create an account, make a purchase, or contact us, we may collect your name, email address, billing/shipping address, phone number, and payment details (processed securely by third-party payment processors).</li>
+                    <li><span class="highlight">🌸 User Content:</span> If you post comments, garden photos, or forum messages, we store that content along with your username and timestamp.</li>
+                    <li><span class="highlight">📊 Automatically Collected Data:</span> We use cookies, log files, and similar technologies to gather information such as IP address, browser type, operating system, referring URLs, pages viewed, and date/time stamps. This helps us understand how our community interacts with plant guides and shop items.</li>
+                    <li><span class="highlight">💌 Newsletter & Marketing:</span> If you opt-in, we track email open rates and link clicks to tailor gardening tips to your interests.</li>
+                </ul>
+                <p>We never intentionally collect sensitive data like health or financial information beyond what’s necessary for purchases. If you are under 13, please do not provide any personal information without parental consent.</p>
+            </div>
+
+            <!-- 3. How We Use Your Information -->
+            <div class="legal-card">
+                <h3><i class="fas fa-cogs"></i> 3. How We Use Your Data — Growing Together</h3>
+                <p>Your information helps us cultivate a better experience for every gardener. Primary uses include:</p>
+                <ul>
+                    <li>✔️ To process transactions and deliver digital or physical products (e-books, plant journals, seeds).</li>
+                    <li>✔️ To send you personalized gardening content, seasonal care reminders, and promotional offers (only if you’ve opted in).</li>
+                    <li>✔️ To improve our website functionality, troubleshoot issues, and analyze usage patterns with tools like Google Analytics.</li>
+                    <li>✔️ To respond to customer support inquiries and maintain community safety by enforcing our Terms of Service.</li>
+                    <li>✔️ To comply with legal obligations and prevent fraudulent activities.</li>
+                </ul>
+                <p>We will never sell your personal data to third parties. Your trust is our most valuable bloom.</p>
+            </div>
+
+            <!-- 4. Legal Basis for Processing (GDPR) -->
+            <div class="legal-card">
+                <h3><i class="fab fa-galactic-republic"></i> 4. Legal Basis for Processing (EEA Users)</h3>
+                <p>If you are located in the European Economic Area, our processing of your personal data is based on the following lawful grounds: (a) the performance of a contract (e.g., fulfilling orders), (b) your consent (e.g., newsletter sign-up), (c) compliance with legal obligations, and (d) our legitimate interests in maintaining and improving our services, provided your rights do not override those interests. You may withdraw consent at any time.</p>
+            </div>
+
+            <!-- 5. Sharing & Third-Party Disclosures -->
+            <div class="legal-card">
+                <h3><i class="fas fa-share-alt"></i> 5. When We Share Your Information</h3>
+                <p>We only share your data in limited, transparent scenarios:</p>
+                <ul>
+                    <li><strong>Service Providers:</strong> We partner with trusted vendors for payment processing (Stripe, PayPal), email marketing (Mailchimp), analytics (Google), and shipping carriers. They access only necessary data and are contractually bound to protect it.</li>
+                    <li><strong>Legal Compliance:</strong> If required by law, court order, or to protect the rights and safety of Qsprout Plant Patch, our users, or the public, we may disclose information.</li>
+                    <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your data may be transferred. We will notify you via email or prominent notice on our site.</li>
+                </ul>
+                <p>We do not rent or sell your personal data to advertisers or third-party platforms.</p>
+            </div>
+
+            <!-- 6. Cookies & Tracking Technologies -->
+            <div class="legal-card">
+                <h3><i class="fas fa-cookie-bite"></i> 6. Cookies & Similar Technologies</h3>
+                <p>Our website uses cookies to enhance your browsing experience and remember your preferences (like language or saved cart items). We also use analytics cookies to understand which plant articles are most popular. You can manage cookie preferences through your browser settings; however, disabling essential cookies may affect functionality. For a detailed list of cookies we use (essential, performance, targeting), please see our <a href="cookies.html" style="color:#9d4edd; text-decoration:underline;">Cookies Policy</a>.</p>
+                <table class="data-table">
+                    <thead>
+                        <tr><th>Cookie Type</th><th>Purpose</th><th>Duration</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Session Cookies</td><td>Maintain login state & cart</td><td>Until browser close</td></tr>
+                        <tr><td>Analytics (Google Analytics)</td><td>Understand visitor flow</td><td>Up to 2 years</td></tr>
+                        <tr><td>Preference Cookies</td><td>Remember language & region</td><td>12 months</td></tr>
+                    </tbody>
+                </table>
+                <p>You may opt out of Google Analytics by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" style="color:#9d4edd;">Google Analytics Opt-out Browser Add-on</a>.</p>
+            </div>
+
+            <!-- 7. Data Security & Retention -->
+            <div class="legal-card">
+                <h3><i class="fas fa-lock"></i> 7. How We Protect Your Data</h3>
+                <p>We implement industry-standard security measures — including SSL encryption, firewalls, and restricted access — to safeguard your personal information. While no method of transmission over the Internet is 100% secure, we continuously update our practices to protect against unauthorized access. We retain your data only as long as necessary to fulfill the purposes outlined in this policy, or as required by law (e.g., transaction records for tax purposes). After that, we securely delete or anonymize the information.</p>
+            </div>
+
+            <!-- 8. Your Privacy Rights (CCPA, GDPR, etc.) -->
+            <div class="legal-card">
+                <h3><i class="fas fa-user-check"></i> 8. Your Rights & Choices</h3>
+                <p>Depending on your location, you may have certain rights regarding your personal data. We are committed to honoring those rights:</p>
+                <ul>
+                    <li><strong>Access & Portability:</strong> Request a copy of the personal data we hold about you.</li>
+                    <li><strong>Correction:</strong> Update inaccurate or incomplete information.</li>
+                    <li><strong>Deletion (“Right to be Forgotten”):</strong> Ask us to delete your personal data, subject to certain exceptions (e.g., legal obligations).</li>
+                    <li><strong>Opt-out of Marketing:</strong> Click the “unsubscribe” link in any email or update your account preferences.</li>
+                    <li><strong>Do Not Sell My Info:</strong> Since we never sell personal data, this right is automatically respected.</li>
+                </ul>
+                <p>To exercise these rights, contact us at <strong>privacy@qsproutplantpatch.com</strong> or via postal address below. We will respond within 30 days. For California residents, we provide a separate notice under the CCPA.</p>
+                <div style="background:#f3e8ff; border-radius: 24px; padding: 12px 20px; margin-top: 10px;">
+                    <i class="fas fa-calendar-week"></i> <strong>California Privacy Notice:</strong> We do not sell your personal information. For more details or to submit a verifiable consumer request, email privacy@qsproutplantpatch.com.
+                </div>
+            </div>
+
+            <!-- 9. Children's Privacy -->
+            <div class="legal-card">
+                <h3><i class="fas fa-child"></i> 9. Children’s Privacy (COPPA)</h3>
+                <p>Qsprout Plant Patch does not knowingly collect personal information from children under 13 years of age. If you are a parent or guardian and believe your child has provided us with personal data, please contact us immediately, and we will take steps to delete such information from our records. Our gardening resources are intended for all ages, but we encourage parental supervision for minors.</p>
+            </div>
+
+            <!-- 10. International Data Transfers -->
+            <div class="legal-card">
+                <h3><i class="fas fa-globe-americas"></i> 10. International Data Transfers</h3>
+                <p>Our servers and business operations are based in the United States. If you access our Site from outside the US, please be aware that your information may be transferred to, stored, and processed in the US where data protection laws may differ from your jurisdiction. By using our services, you consent to this transfer. For EEA users, we rely on Standard Contractual Clauses to ensure adequate protection.</p>
+            </div>
+
+            <!-- 11. Third-Party Links -->
+            <div class="legal-card">
+                <h3><i class="fas fa-external-link-alt"></i> 11. Links to External Sites</h3>
+                <p>Our content may contain links to seed suppliers, gardening tools, or partner blogs. We are not responsible for the privacy practices or content of these third-party websites. We encourage you to read their privacy policies before sharing any personal information.</p>
+            </div>
+
+            <!-- 12. Changes to This Privacy Policy -->
+            <div class="legal-card">
+                <h3><i class="fas fa-history"></i> 12. Updates & Modifications</h3>
+                <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The “Last updated” date at the top indicates when the policy was last revised. We will notify users of material changes via email or a prominent notice on our website. Your continued use after modifications constitutes acceptance of the updated policy.</p>
+                <p class="effective-date"><i class="far fa-clock"></i> This policy is meant to be clear, honest, and rooted in the same care we give every plant. Thank you for trusting us with your journey.</p>
+            </div>
+
+            <!-- 13. Contact Information -->
+            <div class="legal-card">
+                <h3><i class="fas fa-envelope"></i> 13. Questions? Reach Out to Our Privacy Team</h3>
+                <p>If you have any questions about this Privacy Policy, wish to exercise your rights, or need assistance with your data, please contact our Data Protection Officer (DPO) at:</p>
+                <p><strong>Qsprout Plant Patch - Privacy Office</strong><br>
+                432 Blossom Lane, Garden Valley, CA 95688, USA<br>
+                📧 <strong>privacy@qsproutplantpatch.com</strong> (for data rights requests)<br>
+                📞 +1 (888) 277-7688 (ask for Privacy Compliance)<br>
+                For general inquiries: hello@qsproutplantpatch.com</p>
+                <p>We aim to respond within 15 business days, but will never take longer than 30 days. Your voice matters to us.</p>
+            </div>
+
+            <!-- reassurance banner -->
+            <div style="background: #f3e8ff; border-radius: 32px; padding: 1rem 2rem; margin-bottom: 2rem; text-align: center; border: 1px dashed #c084fc;">
+                <p style="font-weight: 500;"><i class="fas fa-hand-holding-heart" style="color:#f472b6;"></i> Your privacy is not just a legal requirement — it’s part of our gardening philosophy. We treat your data like a delicate fern: with gentle care, appropriate sunlight, and never invasive.</p>
+            </div>
+        </div>
+
+        <!-- mini stat block -->
+        <div class="container stats" style="background: linear-gradient(120deg, #fae8ff, #ffe4f0); border-radius: 60px; padding: 1.8rem; margin: 2rem auto 0.5rem auto;">
+            <div class="stat-grid" style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <div class="stat-item"><h4>🔒 256-bit SSL</h4><p>Encryption always</p></div>
+                <div class="stat-item"><h4>🌍 GDPR & CCPA</h4><p>Rights honored</p></div>
+                <div class="stat-item"><h4>🤝 No selling</h4><p>Your data stays yours</p></div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact-foot">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> Qsprout Plant Patch · 432 Blossom Lane, Garden Valley, CA 95688</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (888) 277-7688 | hello@qsproutplantpatch.com</p>
+                <p><i class="fas fa-clock"></i> Mon-Sat: 9am - 6pm | Sunday: 10am - 4pm</p>
+            </div>
+            <div class="social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright container">
+            <p>© 2025 Qsprout Plant Patch — Rooted in transparency. All rights reserved. This Privacy Policy reflects our promise to protect your personal garden of data.</p>
+        </div>
+    </footer>
+</body>
+</html>

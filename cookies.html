@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Qsprout Plant Patch | Cookies Policy – Sweet as Honeydew 🍪🌿</title>
+    <!-- Google Fonts & Smooth Scroll -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(145deg, #faf5ff 0%, #fdf2f8 100%);
+            color: #1e1a2f;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --purple-deep: #6b21a5;
+            --purple-mid: #9d4edd;
+            --purple-soft: #c084fc;
+            --pink-bright: #f472b6;
+            --pink-light: #fbcfe8;
+            --lavender-bg: #f3e8ff;
+            --accent-gold: #f59e0b;
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header navigation (same as contact page) */
+        .navbar {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 2px solid rgba(156, 78, 221, 0.2);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(107, 33, 165, 0.08);
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #9d4edd, #f472b6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            font-size: 1rem;
+            background: none;
+            -webkit-background-clip: unset;
+            color: var(--purple-deep);
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #4a1d6d;
+            transition: 0.2s;
+        }
+        .nav-links a:hover {
+            color: var(--pink-bright);
+        }
+
+        /* cookies policy hero */
+        .policy-hero {
+            text-align: center;
+            padding: 2.5rem 0 1.5rem;
+        }
+        .policy-hero h2 {
+            font-size: 2.6rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--purple-deep);
+            margin-bottom: 0.75rem;
+        }
+        .policy-hero p {
+            font-size: 1.1rem;
+            color: #3b2a4e;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        /* card style for content */
+        .cookies-card {
+            background: white;
+            border-radius: 2rem;
+            padding: 2rem 2.2rem;
+            margin: 2rem 0 2.5rem;
+            box-shadow: 0 20px 35px -12px rgba(107, 33, 165, 0.12);
+            border: 1px solid rgba(192, 132, 252, 0.35);
+        }
+
+        .cookies-card h3 {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--purple-mid);
+            margin: 1.5rem 0 0.8rem 0;
+            border-left: 5px solid var(--pink-bright);
+            padding-left: 1rem;
+        }
+        .cookies-card h3:first-of-type {
+            margin-top: 0;
+        }
+        .cookies-card h4 {
+            font-size: 1.25rem;
+            color: #6b21a5;
+            margin: 1rem 0 0.4rem;
+            font-weight: 700;
+        }
+        .cookies-card p {
+            margin-bottom: 1rem;
+            color: #2d2a3e;
+        }
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.2rem 0;
+            background: #fef9ff;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #f0d9ff;
+            padding: 12px 16px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .cookie-table th {
+            background-color: #f3e5fc;
+            color: #4a1d6d;
+            font-weight: 700;
+        }
+        .cookie-table td {
+            background-color: #fffafd;
+        }
+        .badge-consent {
+            background: #e9f5e9;
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #2c6e2c;
+            margin-bottom: 1rem;
+        }
+        .consent-banner-sim {
+            background: linear-gradient(95deg, #f8edff, #ffeef5);
+            border-radius: 2rem;
+            padding: 1.4rem 2rem;
+            margin: 1.8rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border: 1px solid #e2b4ff;
+        }
+        .btn-cookie {
+            background: var(--purple-mid);
+            border: none;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: 'Inter', sans-serif;
+        }
+        .btn-cookie-outline {
+            background: transparent;
+            border: 2px solid var(--purple-mid);
+            color: var(--purple-deep);
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-cookie:hover {
+            background: var(--pink-bright);
+            transform: translateY(-2px);
+        }
+        .btn-cookie-outline:hover {
+            background: var(--pink-light);
+            border-color: var(--pink-bright);
+        }
+        .flex-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .update-date {
+            font-size: 0.85rem;
+            color: #7c6b8e;
+            border-top: 1px dashed #e1c4f0;
+            padding-top: 1rem;
+            margin-top: 1rem;
+            text-align: right;
+        }
+
+        /* footer matching */
+        footer {
+            background: #1f0a2f;
+            color: #f0e4fc;
+            padding: 2.5rem 0 1.5rem;
+            margin-top: 2rem;
+            border-radius: 40px 40px 0 0;
+        }
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+        .footer-info i {
+            margin-right: 10px;
+            color: var(--pink-bright);
+        }
+        .footer-info p {
+            margin: 0.5rem 0;
+        }
+        .social a {
+            color: #fbcfe8;
+            font-size: 1.5rem;
+            margin-left: 1rem;
+            transition: 0.2s;
+        }
+        .social a:hover {
+            color: var(--pink-bright);
+        }
+        hr {
+            border-color: #6b21a544;
+            margin: 1rem 0;
+        }
+        .copyright {
+            text-align: center;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+        @media (max-width: 760px) {
+            .nav-flex {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .policy-hero h2 {
+                font-size: 2rem;
+            }
+            .cookies-card {
+                padding: 1.5rem;
+            }
+            .consent-banner-sim {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        .list-styled {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        .list-styled li {
+            margin: 0.5rem 0;
+        }
+        hr.divider-light {
+            margin: 1rem 0;
+            background: #e4caf5;
+            height: 1px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <div class="logo">
+                <h1>Qsprout Plant Patch <span>🌿</span></h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html">Terms Of Privacy</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookies Policy</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="policy-hero">
+                <h2>🍪 Sweet as Honeydew <br> Our Cookies & Similar Technologies Policy</h2>
+                <p>At Qsprout Plant Patch, we believe in transparency — just like a sunlit greenhouse. This policy explains how we use cookies, pixels, and local storage to enhance your experience and keep our garden community thriving.</p>
+            </div>
+
+            <div class="cookies-card">
+                <span class="badge-consent"><i class="fas fa-seedling"></i> Last reviewed: March 2025 | 🌸 Always fresh</span>
+                <h3><i class="fas fa-cookie-bite"></i> What are cookies?</h3>
+                <p>Cookies are tiny text files stored on your device when you visit our website. They help us remember your preferences (like your favorite purple-pink theme), analyze site traffic, and provide tailored content. Think of them as little plant tags that help us nurture your journey through our digital nursery.</p>
+
+                <h3>🌿 How we use cookies — the Qsprout way</h3>
+                <p>We use a balanced blend of essential, functional, and analytical cookies. None of them contain personal data unless you’ve chosen to share it via forms. Here’s a detailed breakdown:</p>
+                
+                <table class="cookie-table">
+                    <thead>
+                        <tr><th>Cookie Category</th><th>What they do</th><th>Examples / Duration</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Essential (Strictly Necessary)</strong></td><td>Enable core functions like page navigation, form submission, and security. Without these, the site may misbehave.</td><td>session cookies, CSRF tokens (expire after browsing session)</td></tr>
+                        <tr><td><strong>Performance & Analytics</strong></td><td>Help us count visits, understand which pages are most loved (like our contact page or plant workshops), and improve performance.</td><td>Google Analytics anonymized data, _ga (2 years), _gid (24h)</td></tr>
+                        <tr><td><strong>Functional Preferences</strong></td><td>Remember your choices such as language, region, or if you previously closed our cookie banner.</td><td>‘cookie_consent’ stored for 6 months, theme-preference</td></tr>
+                        <tr><td><strong>Marketing / Social Media</strong></td><td>Allow us to share content on social platforms and measure ad effectiveness (only with your consent).</td><td>Instagram/Facebook pixels, linked to optional interaction.</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>🍪 Your consent & control</h3>
+                <p>When you first visit Qsprout Plant Patch, we show a friendly cookie banner (just like the one below!). You can choose to accept all cookies, reject non-essential ones, or customize your preferences. You can also manage cookies anytime via your browser settings.</p>
+                
+                <!-- interactive cookie consent simulation (educational/demo) -->
+                <div class="consent-banner-sim" id="cookieDemoBanner">
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <i class="fas fa-hand-sparkles" style="font-size: 2rem; color:#9d4edd;"></i>
+                        <div><strong>🌸 We value your privacy.</strong> 🌱 Like a gentle breeze, we only use cookies to improve your experience and remember your plant-loving preferences. Do you accept?</div>
+                    </div>
+                    <div class="flex-buttons">
+                        <button class="btn-cookie" id="acceptCookiesBtn">Accept all cookies 🌿</button>
+                        <button class="btn-cookie-outline" id="rejectOptionalBtn">Reject non-essential</button>
+                    </div>
+                </div>
+                <div id="cookieFeedbackMsg" style="margin: 0.5rem 0 0; font-size: 0.9rem; color:#6b21a5; display: none;"></div>
+
+                <h3>📊 Third-party cookies & blooming partnerships</h3>
+                <p>We occasionally use third-party services to enhance your visit, such as Google Analytics (to understand visitor trends), embedded map from OpenStreetMap, and social media widgets (Instagram & Pinterest). These services may set their own cookies. We do not control those cookies, but you can manage them through your browser or the third-party’s privacy settings.</p>
+                
+                <h4><i class="fas fa-undo-alt"></i> How to manage or delete cookies</h4>
+                <p>Most browsers allow you to block or delete cookies. If you’d like to remove existing cookies or prevent future tracking, you can adjust your browser settings (Chrome, Safari, Firefox, Edge). Please note that blocking essential cookies may affect certain site functionality, like our contact form or remembering your session. Need assistance? Our support team at hello@qsproutplantpatch.com is happy to help — just like a friendly gardening guide!</p>
+                
+                <h4><i class="fas fa-user-shield"></i> Data protection & transparency</h4>
+                <p>We never sell your personal data. Any information collected via cookies is treated with the same care as the rarest orchid. Our full privacy policy details how we process personal information. This cookie policy is part of our commitment to honesty and clarity — because every sprout deserves clear sunlight.</p>
+                
+                <h3>✨ Updates to this Cookie Policy</h3>
+                <p>We may update this policy occasionally to reflect new digital practices or regulations. The “last reviewed” date at the top will always indicate freshness. Significant changes will be highlighted via a website notice or email (for our newsletter subscribers).</p>
+                
+                <div class="update-date">
+                    <i class="far fa-calendar-alt"></i> Cookie Policy version 2.1 — effective from March 15, 2025. 
+                    <br>For any questions regarding cookies, reach out to our Data Blossom Officer at privacy@qsproutplantpatch.com.
+                </div>
+            </div>
+
+            <!-- extra educational segment: interactive preferences and more unique content -->
+            <div style="background: #fdf2f9; border-radius: 2rem; padding: 1.8rem; margin-bottom: 2rem; border-left: 8px solid var(--pink-bright);">
+                <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                    <i class="fas fa-shield-alt" style="font-size: 2.2rem; color: var(--purple-mid);"></i>
+                    <div>
+                        <h4 style="color: var(--purple-deep); margin-bottom: 0.2rem;">Your cookie preferences matter — just like watering schedule 🌱</h4>
+                        <p style="margin: 0;">Qsprout Plant Patch is committed to minimal data collection. You can adjust your preferences anytime by clicking the "Cookie Settings" link in the footer (coming soon!). Meanwhile, our demo below lets you simulate consent and see how we honor choices.</p>
+                    </div>
+                </div>
+                <hr class="divider-light">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 1rem;">
+                    <div><i class="fas fa-check-circle" style="color:#4caf50;"></i> <strong>Essential cookies</strong> always active → ensure smooth navigation.</div>
+                    <div><i class="fas fa-chart-line"></i> <strong>Analytics</strong> are opt-in → help us grow better content.</div>
+                    <div><i class="fas fa-ad"></i> <strong>Marketing cookies</strong> only with consent → respect your digital peace.</div>
+                </div>
+            </div>
+
+            <!-- FAQ mini about cookies tailored for plant lovers -->
+            <div class="cookies-card" style="background: #fff9fc;">
+                <h3><i class="fas fa-question-circle"></i> Cookie & blossom trivia — FAQs</h3>
+                <ul class="list-styled">
+                    <li><strong>🌼 Do cookies track my credit card info?</strong> No — we never store payment details in cookies. Transactions are securely processed via trusted gateways.</li>
+                    <li><strong>🍪 Are there ‘evergreen’ cookies that never expire?</strong> Nope! Our cookies have lifespans between a few hours and up to 2 years (like analytics). You can clear them anytime.</li>
+                    <li><strong>🌸 Why does Qsprout use Facebook pixel?</strong> Only if you consent. It helps us share our purple-pink plant events with people who’d love them — without creepy tracking.</li>
+                    <li><strong>🧑‍🌾 Can I still use the contact form if I reject cookies?</strong> Absolutely! Essential cookies are separate, and our contact form works perfectly even if you reject non-essential ones.</li>
+                </ul>
+                <p style="margin-top: 0.8rem;">Your trust is the sun that helps our garden grow. For additional inquiries, please contact us via our <a href="contact.html" style="color: var(--purple-mid); font-weight: 600;">Contact page</a> and we’ll respond with the warmth of fresh lavender.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer: same as contact but consistent -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> Qsprout Plant Patch · 432 Blossom Lane, Garden Valley, CA 95688</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (888) 277-7688 | hello@qsproutplantpatch.com</p>
+                <p><i class="fas fa-clock"></i> Mon-Sat: 9am - 6pm | Sunday: 10am - 4pm</p>
+            </div>
+            <div class="social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright container">
+            <p>© 2025 Qsprout Plant Patch — Cultivating Dreams in Purple & Pink. All rights reserved. Every blossom tells a story.</p>
+        </div>
+    </footer>
+
+    <!-- interactive script for demo cookie consent simulation + localStorage demo to persist dummy preference -->
+    <script>
+        (function() {
+            const acceptBtn = document.getElementById('acceptCookiesBtn');
+            const rejectBtn = document.getElementById('rejectOptionalBtn');
+            const feedbackDiv = document.getElementById('cookieFeedbackMsg');
+            const demoBanner = document.getElementById('cookieDemoBanner');
+
+            // Helper to show temporary feedback
+            function showFeedback(message, isSuccess = true) {
+                if (feedbackDiv) {
+                    feedbackDiv.style.display = 'block';
+                    feedbackDiv.innerHTML = `<i class="fas ${isSuccess ? 'fa-check-circle' : 'fa-info-circle'}"></i> ${message}`;
+                    feedbackDiv.style.color = isSuccess ? '#2b6e2f' : '#a3416b';
+                    setTimeout(() => {
+                        feedbackDiv.style.display = 'none';
+                    }, 3500);
+                }
+            }
+
+            // Simulate consent saving (just for UI demonstration, no real backend tracking)
+            if (acceptBtn) {
+                acceptBtn.addEventListener('click', function() {
+                    // demo: accept all cookies
+                    localStorage.setItem('qsprout_cookie_consent', 'all');
+                    showFeedback('🌼 Thanks! You accepted all cookies. We’ll remember your preferences (functional, analytics & marketing enabled).', true);
+                    // Optionally fade demo banner with subtle change
+                    if (demoBanner) {
+                        demoBanner.style.opacity = '0.7';
+                        demoBanner.style.transition = '0.3s';
+                        setTimeout(() => { demoBanner.style.opacity = '1'; }, 600);
+                    }
+                });
+            }
+
+            if (rejectBtn) {
+                rejectBtn.addEventListener('click', function() {
+                    localStorage.setItem('qsprout_cookie_consent', 'essential_only');
+                    showFeedback('🍃 You rejected non-essential cookies. Only strictly necessary cookies will operate. Your privacy is respected!', true);
+                    if (demoBanner) {
+                        demoBanner.style.opacity = '0.7';
+                        setTimeout(() => { demoBanner.style.opacity = '1'; }, 600);
+                    }
+                });
+            }
+
+            // Optional: check if a dummy consent already exists (just for demonstration consistency)
+            const existingConsent = localStorage.getItem('qsprout_cookie_consent');
+            if (existingConsent && !sessionStorage.getItem('cookie_notice_shown')) {
+                // just to add subtle message on load if already set, but not intrusive
+                if (existingConsent === 'all') {
+                    console.log('Cookie preferences: all accepted previously (demo)');
+                } else if (existingConsent === 'essential_only') {
+                    console.log('Cookie preferences: essential only (demo)');
+                }
+                sessionStorage.setItem('cookie_notice_shown', 'true');
+            }
+        })();
+    </script>
+    <!-- small style adjustment for list bullets -->
+    <style>
+        .list-styled li {
+            margin-left: 1rem;
+        }
+        .list-styled {
+            list-style-type: disc;
+        }
+        .cookies-card a {
+            color: var(--purple-mid);
+            text-decoration: underline;
+            font-weight: 500;
+        }
+        .cookies-card a:hover {
+            color: var(--pink-bright);
+        }
+    </style>
+</body>
+</html>
